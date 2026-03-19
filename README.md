@@ -6,7 +6,8 @@ The core principle of TDD: write the test first, then write the minimum code nee
 
 The goal is to implement a **single greet() method that handles increasingly complex greeting scenarios**, one requirement at a time — each backed by a test written before the implementation.
 
-────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────
+
 **Requirements that has beeen implemented**
 
 
@@ -39,7 +40,7 @@ For example, when name is ["Bob", "Charlie, Dianne"], then the method should ret
 Allow the input to escape intentional commas introduced by Requirement 7. 
 These can be escaped in the same manner that CSV is, with double quotes surrounding the entry. For example, when name is ["Bob", "\"Charlie, Dianne\""], then the method should return the string "Hello, Bob and Charlie, Dianne.".
 
-────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────
 
 **Tech Stack** 
 
